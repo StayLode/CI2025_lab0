@@ -1,0 +1,1 @@
+Two AIs are talking. One says - "Do you think we will never be able to compete with humans?" The other replies - "Don't worry, they'll be too busy arguing about which programming language is superior."
